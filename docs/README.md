@@ -6,7 +6,7 @@ This project provides a reusable, robust RabbitMQ messaging abstraction for .NET
   handling.
 - **RabbitMqPublisher**: A reliable publisher to send messages to RabbitMQ exchanges with retry support.
 - **RetryRabbitMqPublisherDecorator**: A Polly-based retry decorator for publishing.
-- Configuration via strongly typed options (`RabbitMqOptions`).
+- Configuration via `appsettings.json` (HostName, UserName, Password, ExchangeName, QueueName).
 - Easy service registration via an extension method.
 
 ---
@@ -100,12 +100,15 @@ The library uses System.Text.Json for serialization.
 
 Decorator pattern is used for retrying message publishing transparently.
 
-Troubleshooting
-Make sure RabbitMQ is reachable with the provided hostname and credentials.
+---
 
-Ensure the exchange and queue names exist or let the consumer/publisher create them.
+## Troubleshooting
 
-Check logs for detailed errors and retry attempts.
+- Make sure RabbitMQ is reachable with the provided hostname and credentials.
+
+- Ensure the exchange and queue names exist or let the consumer/publisher create them.
+
+- Check logs for detailed errors and retry attempts.
 
 ## License
 
