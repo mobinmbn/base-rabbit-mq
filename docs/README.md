@@ -1,4 +1,4 @@
-﻿# Shared RabbitMQ Messaging Library
+# Shared RabbitMQ Messaging Library
 
 This project provides a reusable, robust RabbitMQ messaging abstraction for .NET applications. It includes:
 
@@ -100,7 +100,8 @@ The library uses System.Text.Json for serialization.
 
 Decorator pattern is used for retrying message publishing transparently.
 
-Troubleshooting
+## Troubleshooting
+
 Make sure RabbitMQ is reachable with the provided hostname and credentials.
 
 Ensure the exchange and queue names exist or let the consumer/publisher create them.
